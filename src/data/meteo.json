@@ -1,0 +1,31 @@
+{
+ "updated": null,
+ "points": [
+  {
+   "id": "santfrancesc",
+   "name": "Sant Francesc",
+   "lat": 38.7055,
+   "lon": 1.4296,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  },
+  {
+   "id": "lamola",
+   "name": "La Mola",
+   "lat": 38.6656,
+   "lon": 1.5577,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  }
+ ]
+}

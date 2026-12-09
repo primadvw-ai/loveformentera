@@ -1,0 +1,155 @@
+{
+ "_note": "Natale 2026 da formenteraavui.com e lavozdeibiza.com; mercati da ibiza-spotlight.com, forbes.es e mercadillos.org, raccolti il 9 dicembre 2026.",
+ "updated": "2026-12-09",
+ "page": {
+  "brand": "Loveformentera",
+  "email": "info@loveformentera.eu",
+  "title": {
+   "it": "Mercati sull'isola.",
+   "de": "Märkte auf der Insel.",
+   "en": "Markets on the island.",
+   "es": "Mercados en la isla."
+  },
+  "intro": {
+   "it": "Il Mercat de Nadal di Sant Francesc fino al 10 gennaio, il mercato dell'usato tutto l'anno e i mercati artigianali d'estate.",
+   "de": "Der Mercat de Nadal in Sant Francesc bis 10. Januar, der Flohmarkt das ganze Jahr und die Kunsthandwerksmärkte im Sommer.",
+   "en": "The Mercat de Nadal in Sant Francesc until 10 January, the year-round second-hand market and the summer craft markets.",
+   "es": "El Mercat de Nadal de Sant Francesc hasta el 10 de enero, el mercadillo de segunda mano todo el año y los mercadillos artesanos de verano."
+  },
+  "weeklyIntro": {
+   "it": "I mercati artigianali di La Mola e Sant Ferran sono aperti da maggio a ottobre. In inverno restano il mercato dell'usato di Sant Francesc e il mercato contadino del Centre Antoni Tur Gabrielet.",
+   "de": "Die Kunsthandwerksmärkte von La Mola und Sant Ferran sind von Mai bis Oktober geöffnet. Im Winter bleiben der Flohmarkt in Sant Francesc und der Bauernmarkt im Centre Antoni Tur Gabrielet.",
+   "en": "The La Mola and Sant Ferran craft markets open from May to October. In winter you still have the Sant Francesc second-hand market and the farmers’ market at the Centre Antoni Tur Gabrielet.",
+   "es": "Los mercadillos artesanos de La Mola y Sant Ferran abren de mayo a octubre. En invierno quedan el mercadillo de segunda mano de Sant Francesc y el mercado payés del Centre Antoni Tur Gabrielet."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Mercat de Nadal",
+   "town": "Sant Francesc",
+   "where": "Plaça de la Constitució",
+   "sponda": "centro",
+   "from": "2026-12-01",
+   "to": "2027-01-10",
+   "text": {
+    "it": "Le casette di Natale nella piazza del capoluogo, con l'area bambini Mininadal fino al 4 gennaio, concerti il 12 dicembre e la festa di Capodanno.",
+    "de": "Weihnachtsbuden auf dem Hauptplatz, mit dem Kinderbereich Mininadal bis 4. Januar, Konzerten am 12. Dezember und der Silvesterparty.",
+    "en": "Christmas stalls in the main square, with the Mininadal children’s area until 4 January, concerts on 12 December and the New Year’s Eve party.",
+    "es": "Las casetas navideñas en la plaza de la capital, con el área infantil Mininadal hasta el 4 de enero, conciertos el 12 de diciembre y la fiesta de Fin de Año."
+   },
+   "url": "https://formenteraavui.com/2026/11/28/las-fiestas-navidenas-comienzan-formentera-1-diciembre-encendido-del-alumbrado-la-inauguracion-del-mercat-nadal/"
+  }
+ ],
+ "markets": [
+  {
+   "day": 2,
+   "town": "Sant Francesc",
+   "where": "Jardí de ses Eres",
+   "sponda": "centro",
+   "type": "artigianato",
+   "weeks": null,
+   "season": null,
+   "hours": "11-14"
+  },
+  {
+   "day": 6,
+   "town": "Sant Francesc",
+   "where": "Jardí de ses Eres",
+   "sponda": "centro",
+   "type": "artigianato",
+   "weeks": null,
+   "season": null,
+   "hours": "11-14"
+  },
+  {
+   "day": 1,
+   "town": "Sant Francesc",
+   "where": "Centre Antoni Tur Gabrielet",
+   "sponda": "centro",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "9-14"
+  },
+  {
+   "day": 3,
+   "town": "Sant Francesc",
+   "where": "Centre Antoni Tur Gabrielet",
+   "sponda": "centro",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "9-14"
+  },
+  {
+   "day": 5,
+   "town": "Sant Francesc",
+   "where": "Centre Antoni Tur Gabrielet",
+   "sponda": "centro",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "9-14"
+  },
+  {
+   "day": 6,
+   "town": "Sant Francesc",
+   "where": "Centre Antoni Tur Gabrielet",
+   "sponda": "centro",
+   "type": "agricolo",
+   "weeks": null,
+   "season": null,
+   "hours": "9-14"
+  },
+  {
+   "day": 3,
+   "town": "El Pilar de la Mola",
+   "where": "Plaza del Pilar",
+   "sponda": "mola",
+   "type": "artigianato",
+   "weeks": null,
+   "season": "mag-ott",
+   "hours": "16-22"
+  },
+  {
+   "day": 0,
+   "town": "El Pilar de la Mola",
+   "where": "Plaza del Pilar",
+   "sponda": "mola",
+   "type": "artigianato",
+   "weeks": null,
+   "season": "mag-ott",
+   "hours": "16-22"
+  },
+  {
+   "day": 4,
+   "town": "Sant Ferran",
+   "where": "Centro del pueblo",
+   "sponda": "centro",
+   "type": "serale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": "20-24"
+  },
+  {
+   "day": 5,
+   "town": "Sant Ferran",
+   "where": "Centro del pueblo",
+   "sponda": "centro",
+   "type": "serale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": "20-24"
+  },
+  {
+   "day": 6,
+   "town": "Sant Ferran",
+   "where": "Centro del pueblo",
+   "sponda": "centro",
+   "type": "serale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": "20-24"
+  }
+ ]
+}

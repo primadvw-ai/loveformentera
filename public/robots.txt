@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loveformentera.eu/sitemap-index.xml

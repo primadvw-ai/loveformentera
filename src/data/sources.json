@@ -1,0 +1,212 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | jsonld | manual | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Formentera%22%20when%3A7d&hl=es&gl=ES&ceid=ES:es"
+  }
+ ],
+ "events": [
+  {
+   "id": "redazione",
+   "name": "Redazione Loveformentera",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Mercat de Nadal",
+     "category": "mercato",
+     "start": "2026-12-01",
+     "end": "2027-01-10",
+     "town": "Sant Francesc",
+     "place": "Plaça de la Constitució",
+     "sponda": "centro",
+     "url": "https://formenteraavui.com/2026/11/28/las-fiestas-navidenas-comienzan-formentera-1-diciembre-encendido-del-alumbrado-la-inauguracion-del-mercat-nadal/",
+     "sourceName": "Formentera Avui"
+    },
+    {
+     "title": "Mininadal",
+     "category": "famiglie",
+     "start": "2026-12-01",
+     "end": "2027-01-04",
+     "town": "Sant Francesc",
+     "place": "Plaça de la Constitució",
+     "sponda": "centro",
+     "url": "https://formenteraavui.com/2026/11/28/las-fiestas-navidenas-comienzan-formentera-1-diciembre-encendido-del-alumbrado-la-inauguracion-del-mercat-nadal/",
+     "sourceName": "Formentera Avui"
+    },
+    {
+     "title": "Exposició col·lectiva de Nadal",
+     "category": "cultura",
+     "start": "2026-12-09",
+     "end": "2026-12-09",
+     "town": "Sant Francesc",
+     "place": "Sala de Exposicions, Ajuntament Vell",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Cantam Nadales",
+     "category": "famiglie",
+     "start": "2026-12-10",
+     "end": "2026-12-10",
+     "town": "Sant Francesc",
+     "place": "Sala de Cultura (Cine)",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Cuentacuentos: El arbolito mágico de Navidad",
+     "category": "famiglie",
+     "start": "2026-12-11",
+     "end": "2026-12-11",
+     "town": "Sant Ferran",
+     "place": "Punt de Lectura",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Conciertos en el Mercat de Nadal: Gualicho, Guarrománticos y Sant'Alegria Groove",
+     "category": "cultura",
+     "start": "2026-12-12",
+     "end": "2026-12-12",
+     "town": "Sant Francesc",
+     "place": "Plaça de la Constitució",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Cantada de Nadal y baile",
+     "category": "cultura",
+     "start": "2026-12-13",
+     "end": "2026-12-13",
+     "town": "Sant Francesc",
+     "place": "Club de Jubilados",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Conciertos de Navidad de las escuelas de música",
+     "category": "cultura",
+     "start": "2026-12-15",
+     "end": "2026-12-16",
+     "town": "Sant Francesc",
+     "place": "Iglesia de Sant Francesc",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Visita de Papá Noel",
+     "category": "famiglie",
+     "start": "2026-12-17",
+     "end": "2026-12-17",
+     "town": "Sant Francesc",
+     "place": "Sala de Cultura (Cine)",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Belén viviente",
+     "category": "famiglie",
+     "start": "2026-12-18",
+     "end": "2026-12-18",
+     "town": "Sant Francesc",
+     "place": "Sala de Cultura (Cine)",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Concierto del coro Taller de Veus",
+     "category": "cultura",
+     "start": "2026-12-18",
+     "end": "2026-12-18",
+     "town": "Sant Francesc",
+     "place": "Iglesia de Sant Francesc",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Taller de salsa de Nadal",
+     "category": "sagra",
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "town": "Sant Francesc",
+     "place": "Centre Antoni Tur Gabrielet",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Caramelles de Nadal",
+     "category": "cultura",
+     "start": "2026-12-24",
+     "end": "2026-12-26",
+     "town": "Formentera",
+     "place": "Iglesias de Sant Francesc, Sant Ferran y El Pilar",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Diverespai",
+     "category": "famiglie",
+     "start": "2026-12-27",
+     "end": "2027-01-04",
+     "town": "Sant Francesc",
+     "place": "Polideportivo IES Marc Ferrer",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    },
+    {
+     "title": "Fiesta de Fin de Año",
+     "category": "cultura",
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "town": "Sant Francesc",
+     "place": "Mercat de Nadal",
+     "sponda": "centro",
+     "url": "https://formenteraavui.com/2026/11/28/las-fiestas-navidenas-comienzan-formentera-1-diciembre-encendido-del-alumbrado-la-inauguracion-del-mercat-nadal/",
+     "sourceName": "Formentera Avui"
+    },
+    {
+     "title": "Cabalgata de Reyes",
+     "category": "famiglie",
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "town": "Formentera",
+     "place": "Formentera",
+     "sponda": "centro",
+     "url": "https://lavozdeibiza.com/que-hacer-en-ibiza-y-formentera/navidad-en-formentera-todas-las-fechas-desde-el-encendido-hasta-los-reyes-magos/",
+     "sourceName": "La Voz de Ibiza"
+    }
+   ]
+  }
+ ],
+ "weather": [
+  {
+   "id": "santfrancesc",
+   "name": "Sant Francesc",
+   "lat": 38.7055,
+   "lon": 1.4296
+  },
+  {
+   "id": "lamola",
+   "name": "La Mola",
+   "lat": 38.6656,
+   "lon": 1.5577
+  }
+ ]
+}

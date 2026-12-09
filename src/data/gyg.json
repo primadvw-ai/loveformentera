@@ -1,0 +1,110 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Formentera boat",
+   "img": "/img/gyg-barca.jpg",
+   "cat": "barca",
+   "place": "La Savina",
+   "t": {
+    "it": "Formentera in barca",
+    "de": "Formentera mit dem Boot",
+    "en": "Formentera by boat",
+    "es": "Formentera en barco"
+   },
+   "s": {
+    "it": "Giri dell'isola e S'Espalmador",
+    "de": "Inselrundfahrten und S'Espalmador",
+    "en": "Island trips and S'Espalmador",
+    "es": "Vueltas a la isla y S'Espalmador"
+   },
+   "dur": {
+    "it": "2-8 ore",
+    "de": "2-8 Stunden",
+    "en": "2-8 hours",
+    "es": "2-8 horas"
+   }
+  },
+  {
+   "q": "Formentera from Ibiza",
+   "img": "/img/gyg-ibiza.jpg",
+   "cat": "barca",
+   "place": "La Savina",
+   "t": {
+    "it": "Da Ibiza a Formentera",
+    "de": "Von Ibiza nach Formentera",
+    "en": "Ibiza to Formentera",
+    "es": "De Ibiza a Formentera"
+   },
+   "s": {
+    "it": "Traghetti e gite in giornata",
+    "de": "Fähren und Tagesausflüge",
+    "en": "Ferries and day trips",
+    "es": "Ferris y excursiones de un día"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day",
+    "es": "1 día"
+   }
+  },
+  {
+   "q": "Formentera kayak",
+   "img": "/img/gyg-kayak.jpg",
+   "cat": "sport",
+   "place": "Formentera",
+   "t": {
+    "it": "Kayak e snorkeling",
+    "de": "Kajak und Schnorcheln",
+    "en": "Kayak and snorkelling",
+    "es": "Kayak y snorkel"
+   },
+   "s": {
+    "it": "Grotte e calette lungo la costa",
+    "de": "Höhlen und Buchten an der Küste",
+    "en": "Caves and coves along the coast",
+    "es": "Cuevas y calas por la costa"
+   },
+   "dur": {
+    "it": "2-4 ore",
+    "de": "2-4 Stunden",
+    "en": "2-4 hours",
+    "es": "2-4 horas"
+   }
+  },
+  {
+   "q": "Formentera bike",
+   "img": "/img/gyg-bici.jpg",
+   "cat": "sport",
+   "place": "Sant Francesc",
+   "t": {
+    "it": "Formentera in bici",
+    "de": "Formentera mit dem Rad",
+    "en": "Formentera by bike",
+    "es": "Formentera en bici"
+   },
+   "s": {
+    "it": "Noleggi e tour guidati",
+    "de": "Verleih und geführte Touren",
+    "en": "Rentals and guided tours",
+    "es": "Alquiler y tours guiados"
+   },
+   "dur": {
+    "it": "2-8 ore",
+    "de": "2-8 Stunden",
+    "en": "2-8 hours",
+    "es": "2-8 horas"
+   }
+  }
+ ],
+ "places": {
+  "sant-francesc": "Sant Francesc",
+  "la-savina-ses-illetes": "La Savina",
+  "es-pujols": "Es Pujols",
+  "la-mola": "La Mola",
+  "es-calo-migjorn": "Es Caló"
+ }
+}
