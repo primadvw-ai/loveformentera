@@ -1,7 +1,7 @@
 import type { Lang } from './i18n';
 import bikeData from '../data/bike.json';
 
-export type BikeCat = 'pla' | 'mola';
+export type BikeCat = 'pla' | 'mola' | 'mig';
 export type Diff = 'easy' | 'mid' | 'hard';
 export interface BikeRoute {
   cat: BikeCat; n: number; name: string; slug: string; diff: Diff; km: number; gain: number;
@@ -12,11 +12,12 @@ export interface BikeRoute {
   poly: [number, number][] | null; prof: [number, number][] | null;
 }
 export const routes = bikeData as unknown as BikeRoute[];
-export const CATS: BikeCat[] = ['pla', 'mola'];
+export const CATS: BikeCat[] = ['pla', 'mola', 'mig'];
 
 export const CAT: Record<BikeCat, { label: Record<Lang, string>; claim: Record<Lang, string>; intro: Record<Lang, string>; map: string }> = {
   pla: { label: {"it": "L'isola piana", "de": "Die flache Insel", "en": "The flat island", "es": "La isla llana"}, claim: {"it": "Tra saline, spiagge e fari", "de": "Zwischen Salinen, Stränden und Leuchttürmen", "en": "Among salt pans, beaches and lighthouses", "es": "Entre salinas, playas y faros"}, intro: {"it": "Le strade e le vie verdi della parte occidentale, quasi tutte in piano: dal porto della Savina a Es Pujols e da Sant Francesc al Cap de Barbaria.", "de": "Straßen und grüne Wege im flachen Westen: vom Hafen La Savina nach Es Pujols und von Sant Francesc zum Cap de Barbaria.", "en": "The roads and green routes of the flat western side: from La Savina harbour to Es Pujols and from Sant Francesc to Cap de Barbaria.", "es": "Las carreteras y rutas verdes del oeste, casi todo llano: del puerto de La Savina a Es Pujols y de Sant Francesc al Cap de Barbaria."}, map: '' },
   mola: { label: {"it": "La Mola", "de": "La Mola", "en": "La Mola", "es": "La Mola"}, claim: {"it": "L'altopiano sopra il mare", "de": "Das Hochplateau über dem Meer", "en": "The plateau above the sea", "es": "La meseta sobre el mar"}, intro: {"it": "L'unica vera salita dell'isola, da Es Caló al Pilar de la Mola, e il rettilineo fino al faro sulla scogliera.", "de": "Der einzige echte Anstieg der Insel, von Es Caló nach El Pilar de la Mola, und die Gerade bis zum Leuchtturm an der Klippe.", "en": "The island’s only real climb, from Es Caló to El Pilar de la Mola, and the straight road to the lighthouse on the cliff.", "es": "La única subida de verdad de la isla, de Es Caló al Pilar de la Mola, y la recta hasta el faro sobre el acantilado."}, map: '' },
+  mig: { label: {"it": "Il Migjorn", "de": "Der Migjorn", "en": "The Migjorn", "es": "El Migjorn"}, claim: {"it": "La costa sud e le sue spiagge", "de": "Die Südküste und ihre Strände", "en": "The south coast and its beaches", "es": "La costa sur y sus playas"}, intro: {"it": "Da Sant Ferran verso la lunga spiaggia del Migjorn e lungo la strada che porta a Es Caló, ai piedi della Mola.", "de": "Von Sant Ferran zum langen Strand des Migjorn und auf der Straße nach Es Caló am Fuß von La Mola.", "en": "From Sant Ferran to the long Migjorn beach and along the road to Es Caló, at the foot of La Mola.", "es": "De Sant Ferran a la larga playa de Migjorn y por la carretera hacia Es Caló, a los pies de La Mola."}, map: '' },
 };
 
 export const DIFF: Record<Diff, Record<Lang, string>> = {
@@ -30,6 +31,12 @@ export const NOTES: Record<string, Record<Lang, string>> = {
   barbaria: {"it": "Leggera salita nel tratto finale. Al tramonto c'è molta gente: luci accese. Sola andata.", "de": "Leichter Anstieg am Ende. Bei Sonnenuntergang viel Betrieb: Licht an. Einfache Strecke.", "en": "A gentle climb at the end. Busy at sunset: lights on. One way.", "es": "Ligera subida al final. Al atardecer hay mucha gente: luces encendidas. Solo ida."},
   pujada: {"it": "La salita più impegnativa dell'isola, circa 140 metri. Sola andata, adatta all'e-bike.", "de": "Der anspruchsvollste Anstieg der Insel, etwa 140 Höhenmeter. Einfache Strecke, gut mit E-Bike.", "en": "The island’s hardest climb, about 140 metres. One way, suited to e-bikes.", "es": "La subida más exigente de la isla, unos 140 metros. Solo ida, apta para e-bike."},
   farmola: {"it": "In piano, breve. Al faro non sporgerti oltre i muretti. Sola andata.", "de": "Flach und kurz. Am Leuchtturm nicht über die Mauern lehnen. Einfache Strecke.", "en": "Flat and short. At the lighthouse, stay behind the walls. One way.", "es": "Llano y corto. En el faro no pases de los muretes. Solo ida."},
+  illetes: {"it": "In piano. L'accesso al parco con veicoli a motore è a pagamento in estate; in bici si entra liberamente. Sola andata.", "de": "Flach. Die Zufahrt in den Park mit Motorfahrzeugen ist im Sommer gebührenpflichtig; mit dem Rad frei. Einfache Strecke.", "en": "Flat. Motor vehicles pay to enter the park in summer; bikes go in free. One way.", "es": "Llano. En verano el acceso al parque con vehículos a motor es de pago; en bici se entra libremente. Solo ida."},
+  savsf: {"it": "Quasi tutto in piano, ideale appena sbarcati. Sola andata.", "de": "Fast ganz flach, ideal direkt nach der Ankunft mit der Fähre. Einfache Strecke.", "en": "Almost entirely flat, ideal straight off the ferry. One way.", "es": "Casi todo llano, ideal nada más bajar del barco. Solo ida."},
+  saona: {"it": "Leggeri saliscendi. Al ritorno dopo il tramonto servono le luci. Sola andata.", "de": "Leichtes Auf und Ab. Für die Rückfahrt nach Sonnenuntergang Licht mitnehmen. Einfache Strecke.", "en": "Gentle ups and downs. Bring lights for the ride back after sunset. One way.", "es": "Ligeros toboganes. Para volver tras el atardecer hacen falta luces. Solo ida."},
+  pprima: {"it": "Breve e facile, adatto ai bambini. Sola andata.", "de": "Kurz und leicht, gut mit Kindern. Einfache Strecke.", "en": "Short and easy, good with children. One way.", "es": "Corto y fácil, apto para niños. Solo ida."},
+  camari: {"it": "In piano e brevissimo. Sola andata.", "de": "Flach und sehr kurz. Einfache Strecke.", "en": "Flat and very short. One way.", "es": "Llano y muy corto. Solo ida."},
+  sfcalo: {"it": "Strada principale con traffico in estate: meglio la mattina presto. Sola andata, si può proseguire verso la Mola.", "de": "Hauptstraße mit Verkehr im Sommer: am besten früh morgens. Einfache Strecke, Weiterfahrt nach La Mola möglich.", "en": "Main road with summer traffic: best early in the morning. One way; you can continue up to La Mola.", "es": "Carretera principal con tráfico en verano: mejor a primera hora. Solo ida; se puede seguir hacia La Mola."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));

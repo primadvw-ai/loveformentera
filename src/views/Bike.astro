@@ -11,10 +11,10 @@ const T = t(lang);
 const L = (o: Record<Lang, string>) => o[lang];
 const jsonld = crumbs([{ name: 'Loveformentera', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
 const intro = L({
-  it: `${routes.length} percorsi brevi su un’isola fatta per la bici: dal porto della Savina a Es Pujols, da Sant Francesc al Cap de Barbaria e la salita alla Mola fino al faro. Per ognuno trovi distanza, dislivello, difficoltà, tracciato, profilo altimetrico e traccia GPX.`,
-  de: `${routes.length} kurze Routen auf einer Insel wie gemacht fürs Rad: von La Savina nach Es Pujols, von Sant Francesc zum Cap de Barbaria und hinauf nach La Mola bis zum Leuchtturm. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
-  en: `${routes.length} short routes on an island made for cycling: from La Savina to Es Pujols, from Sant Francesc to Cap de Barbaria and up to La Mola and its lighthouse. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
-  es: `${routes.length} rutas cortas en una isla hecha para la bici: de La Savina a Es Pujols, de Sant Francesc al Cap de Barbaria y la subida a La Mola hasta el faro. Cada una con distancia, desnivel, dificultad, trazado, perfil de altitud y track GPX.`,
+  it: `${routes.length} percorsi brevi su un’isola fatta per la bici: dalle saline di Ses Illetes al faro della Mola, da Cala Saona alla spiaggia del Migjorn. Per ognuno trovi distanza, dislivello, difficoltà, tracciato, profilo altimetrico e traccia GPX.`,
+  de: `${routes.length} kurze Routen auf einer Insel wie gemacht fürs Rad: von den Salinen bei Ses Illetes bis zum Leuchtturm von La Mola, von Cala Saona bis zum Strand von Migjorn. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
+  en: `${routes.length} short routes on an island made for cycling: from the salt pans of Ses Illetes to the La Mola lighthouse, from Cala Saona to Migjorn beach. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
+  es: `${routes.length} rutas cortas en una isla hecha para la bici: de las salinas de Ses Illetes al faro de La Mola, de Cala Saona a la playa de Migjorn. Cada una con distancia, desnivel, dificultad, trazado, perfil de altitud y track GPX.`,
 });
 const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way', es: 'solo ida' }) : ''}`;
 ---
