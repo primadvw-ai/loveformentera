@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-25T21:20:35.168Z",
+ "updated": "2026-12-26T05:56:25.607Z",
  "points": [
   {
    "id": "santfrancesc",
    "name": "Sant Francesc",
    "lat": 38.7055,
    "lon": 1.4296,
-   "temp": 16.2,
+   "temp": 14.8,
    "code": 0,
-   "wind": 8.3,
-   "gust": 14,
-   "dir": 268,
-   "dirName": "O",
-   "time": "2026-12-25T22:15"
+   "wind": 1.8,
+   "gust": 2.5,
+   "dir": 11,
+   "dirName": "N",
+   "time": "2026-12-26T06:45"
   },
   {
    "id": "lamola",
    "name": "La Mola",
    "lat": 38.6656,
    "lon": 1.5577,
-   "temp": 16.4,
+   "temp": 15.9,
    "code": 0,
-   "wind": 11.9,
-   "gust": 18.4,
-   "dir": 268,
-   "dirName": "O",
-   "time": "2026-12-25T22:15"
+   "wind": 2.1,
+   "gust": 3.2,
+   "dir": 31,
+   "dirName": "NE",
+   "time": "2026-12-26T06:45"
   }
  ]
 }
