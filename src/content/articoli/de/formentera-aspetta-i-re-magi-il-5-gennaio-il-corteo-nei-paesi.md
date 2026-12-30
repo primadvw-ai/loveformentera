@@ -7,6 +7,7 @@ image: "/img/hero-1.jpg"
 source: "Noudiari.es"
 sourceUrl: "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSlFOeEV5XzJTN2tDa2ttSUZRTURfZjhpWk5Ob1R5a0xpUktvRURFLWJ4ejBwVU9Gc2Fla0h5RWFGUFhFcWY2ejdWSVBSV3hVeUREWjEtcHBoRE5Eay1uc0phS3d0d0RpMzcxeVFjWHZBQmo1ZWZ0OERlMGVwRDBiYTVFMEJqTXpwRUN5cjdRdGhDQmk2V2lBVEQ2MUttUkJSeWZhLUktNE1aSVVmWlZ0bEJWa3d5bUJnR1ZJbmlxa0VPQnZtVGdJdnVQcw?oc=5"
 news: true
+draft: true
 ---
 Die Heiligen Drei Könige kommen wieder nach Formentera. Am Dienstag, dem 5. Januar, zieht ihr Umzug durch die Orte der Insel. Er gehört zu den Höhepunkten der Festtage, vor allem für Kinder.
 
